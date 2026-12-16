@@ -1,0 +1,28 @@
+Rules:
+  ok: start: White d4 & e5, Black d5 & e4, Black to move first
+  ok: start: Black has exactly d3, c4, f5, e6
+  ok: move flips all 8 directions at once
+  ok: make_move places the disc and flips them
+  ok: make_move does not change the original board
+  ok: long line of 6 flips
+  ok: no own disc at the end: no flip, illegal
+  ok: gap (empty square) breaks the line
+  ok: own disc directly next to it flips nothing
+  ok: no wrap from end of one row to start of the next
+  ok: no wrap at right edge (row 1 col 8 -> row 2 col 1)
+  ok: occupied square is never legal
+  ok: off-board square is never legal
+  ok: pass: Black has no move, White does, game not over
+  ok: game over with empties when nobody can move
+  ok: game over on a full board
+  ok: game over when one colour is wiped out
+Perft (move-sequence counts from the start position):
+  ok: depth 1: 4 (0.0s)
+  ok: depth 2: 12 (0.0s)
+  ok: depth 3: 56 (0.0s)
+  ok: depth 4: 244 (0.0s)
+  ok: depth 5: 1,396 (0.1s)
+  ok: depth 6: 8,200 (0.5s)
+  ok: depth 7: 55,092 (2.8s)
+  ok: depth 8: 390,216 (21.0s)
+All rule tests passed.

@@ -1,0 +1,25 @@
+E1: baseline comparison
+  AlphaBeta-d4 vs Random (100 games)... 100-0-0, avg diff +52.2, 780 nodes/move [114.7s]
+  AlphaBeta-d4 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +52.3, 726 nodes/move [106.8s]
+  ShallowMinimax-d2 vs Random (100 games)... 72-28-0, avg diff +11.8, 72 nodes/move [4.2s]
+E2: pruning effect (Minimax vs Alpha-Beta at the same depth)
+  depth 2 (10 games)... 267/267 identical, 50.4% nodes saved [4.7s]
+  depth 3 (10 games)... 271/271 identical, 69.8% nodes saved [24.7s]
+  depth 4 (10 games)... 297/297 identical, 88.5% nodes saved [106.3s]
+E3: effect of depth
+  AlphaBeta-d2 vs ShallowMinimax-d2 (100 games)... 91-9-0, avg diff +41.1, 318 nodes/move [16.4s]
+  AlphaBeta-d4 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +52.3, 726 nodes/move [91.9s]
+  AlphaBeta-d6 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +55.9, 5363 nodes/move [1139.6s]
+  AlphaBeta-d4 vs AlphaBeta-d2 (100 games)... 85-14-1, avg diff +29.1, 933 nodes/move [137.7s]
+  AlphaBeta-d6 vs AlphaBeta-d4 (100 games)... 84-16-0, avg diff +23.4, 11203 nodes/move [9272.5s]
+E4: evaluation features (one removed at a time)
+  AlphaBeta-d4 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +52.3, 726 nodes/move [35.4s]
+  AlphaBeta-d4-no-mobility vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +47.1, 832 nodes/move [16.7s]
+  AlphaBeta-d4-no-corners vs ShallowMinimax-d2 (100 games)... 99-1-0, avg diff +43.0, 793 nodes/move [36.2s]
+  AlphaBeta-d4-no-positional vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +51.2, 698 nodes/move [34.6s]
+  AlphaBeta-d4-no-disc vs ShallowMinimax-d2 (100 games)... 97-3-0, avg diff +48.7, 720 nodes/move [30.8s]
+  AlphaBeta-d4-no-mobility vs AlphaBeta-d4 (100 games)... 16-83-1, avg diff -26.5, 486 nodes/move [44.0s]
+  AlphaBeta-d4-no-corners vs AlphaBeta-d4 (100 games)... 24-72-4, avg diff -18.5, 1145 nodes/move [119.4s]
+  AlphaBeta-d4-no-positional vs AlphaBeta-d4 (100 games)... 29-70-1, avg diff -7.6, 1121 nodes/move [124.1s]
+  AlphaBeta-d4-no-disc vs AlphaBeta-d4 (100 games)... 61-39-0, avg diff +6.4, 966 nodes/move [112.1s]
+Done in 11573.3s. Results in results/

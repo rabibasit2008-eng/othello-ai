@@ -1,0 +1,10 @@
+92 positions
+{'agent': 'Shallow Minimax (d2, disc diff)', 'positions': 92, 'mean_nodes': 50, 'median_nodes': 46, 'max_nodes': 163, 'mean_time_s': 0.0007, 'median_time_s': 0.0007, 'max_time_s': 0.002, 'us_per_node': 15, 'max_depth': 2}
+{'agent': 'Minimax d2', 'positions': 92, 'mean_nodes': 50, 'median_nodes': 46, 'max_nodes': 163, 'mean_time_s': 0.0038, 'median_time_s': 0.003, 'max_time_s': 0.014, 'us_per_node': 77, 'max_depth': 2}
+{'agent': 'Minimax d3', 'positions': 92, 'mean_nodes': 488, 'median_nodes': 416, 'max_nodes': 1962, 'mean_time_s': 0.0328, 'median_time_s': 0.029, 'max_time_s': 0.157, 'us_per_node': 67, 'max_depth': 3}
+{'agent': 'Minimax d4', 'positions': 92, 'mean_nodes': 3404, 'median_nodes': 2503, 'max_nodes': 21246, 'mean_time_s': 0.2285, 'median_time_s': 0.1672, 'max_time_s': 1.687, 'us_per_node': 67, 'max_depth': 4}
+{'agent': 'Alpha-Beta d2', 'positions': 92, 'mean_nodes': 26, 'median_nodes': 25, 'max_nodes': 71, 'mean_time_s': 0.0021, 'median_time_s': 0.0016, 'max_time_s': 0.009, 'us_per_node': 80, 'max_depth': 2}
+{'agent': 'Alpha-Beta d4', 'positions': 92, 'mean_nodes': 406, 'median_nodes': 322, 'max_nodes': 2373, 'mean_time_s': 0.0238, 'median_time_s': 0.0154, 'max_time_s': 0.165, 'us_per_node': 59, 'max_depth': 4}
+{'agent': 'Alpha-Beta d6', 'positions': 92, 'mean_nodes': 5880, 'median_nodes': 4079, 'max_nodes': 38701, 'mean_time_s': 0.3313, 'median_time_s': 0.1775, 'max_time_s': 2.621, 'us_per_node': 56, 'max_depth': 6}
+{'agent': 'Alpha-Beta d4, no ordering', 'positions': 92, 'mean_nodes': 514, 'median_nodes': 348, 'max_nodes': 3421, 'mean_time_s': 0.0318, 'median_time_s': 0.0153, 'max_time_s': 0.226, 'us_per_node': 62, 'max_depth': 4}
+{'agent': 'Final agent: Alpha-Beta d4 + endgame search', 'positions': 92, 'mean_nodes': 823, 'median_nodes': 340, 'max_nodes': 30720, 'mean_time_s': 0.0356, 'median_time_s': 0.0211, 'max_time_s': 0.46, 'us_per_node': 43, 'max_depth': 14}

@@ -1,0 +1,25 @@
+E1: baseline comparison
+  AlphaBeta-d4 vs Random (100 games)... 100-0-0, avg diff +46.2, 520 nodes/move [89.6s]
+  AlphaBeta-d4 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +46.2, 414 nodes/move [117.5s]
+  ShallowMinimax-d2 vs Random (100 games)... 72-28-0, avg diff +11.8, 72 nodes/move [4.3s]
+E2: pruning effect (Minimax vs Alpha-Beta at the same depth)
+  depth 2 (10 games)... 267/267 identical, 50.4% nodes saved [4.6s]
+  depth 3 (10 games)... 271/271 identical, 69.8% nodes saved [28.0s]
+  depth 4 (10 games)... 297/297 identical, 88.5% nodes saved [140.2s]
+E3: effect of depth
+  AlphaBeta-d2 vs ShallowMinimax-d2 (100 games)... 89-11-0, avg diff +31.8, 27 nodes/move [9.6s]
+  AlphaBeta-d4 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +46.2, 414 nodes/move [90.5s]
+  AlphaBeta-d6 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +53.0, 5309 nodes/move [1041.9s]
+  AlphaBeta-d4 vs AlphaBeta-d2 (100 games)... 89-11-0, avg diff +28.0, 683 nodes/move [151.0s]
+  AlphaBeta-d6 vs AlphaBeta-d4 (100 games)... 82-18-0, avg diff +22.9, 11047 nodes/move [1078.6s]
+E4: evaluation features (one removed at a time)
+  AlphaBeta-d4 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +46.2, 414 nodes/move [30.5s]
+  AlphaBeta-d4-no-mobility vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +38.3, 437 nodes/move [12.7s]
+  AlphaBeta-d4-no-corners vs ShallowMinimax-d2 (100 games)... 96-2-2, avg diff +34.8, 448 nodes/move [32.7s]
+  AlphaBeta-d4-no-positional vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +45.5, 437 nodes/move [31.5s]
+  AlphaBeta-d4-no-disc vs ShallowMinimax-d2 (100 games)... 97-3-0, avg diff +41.7, 401 nodes/move [27.6s]
+  AlphaBeta-d4-no-mobility vs AlphaBeta-d4 (100 games)... 21-78-1, avg diff -19.6, 370 nodes/move [40.8s]
+  AlphaBeta-d4-no-corners vs AlphaBeta-d4 (100 games)... 22-78-0, avg diff -20.1, 837 nodes/move [113.6s]
+  AlphaBeta-d4-no-positional vs AlphaBeta-d4 (100 games)... 30-66-4, avg diff -8.8, 842 nodes/move [121.4s]
+  AlphaBeta-d4-no-disc vs AlphaBeta-d4 (100 games)... 61-38-1, avg diff +2.0, 737 nodes/move [107.0s]
+Done in 3274.1s. Results in results/

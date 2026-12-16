@@ -1,0 +1,14 @@
+Engine:
+  fast get_flips == reference on 230272 square checks
+Agents:
+  Alpha-Beta takes an available corner
+  disabling a feature zeroes it
+  endgame search matches exact Minimax on 272 positions (<= 7 empties)
+  disc-diff eval depth 1: identical on 60 positions, nodes Minimax=561 AlphaBeta=561 (0.0% saved)
+  disc-diff eval depth 2: identical on 60 positions, nodes Minimax=5166 AlphaBeta=3116 (39.7% saved)
+  disc-diff eval depth 3: identical on 60 positions, nodes Minimax=52448 AlphaBeta=15455 (70.5% saved)
+  heuristic eval depth 1: identical on 60 positions, nodes Minimax=561 AlphaBeta=561 (0.0% saved)
+  heuristic eval depth 2: identical on 60 positions, nodes Minimax=5166 AlphaBeta=2199 (57.4% saved)
+  heuristic eval depth 3: identical on 60 positions, nodes Minimax=52448 AlphaBeta=10633 (79.7% saved)
+  heuristic eval depth 4: identical on 36 positions, nodes Minimax=300707 AlphaBeta=20965 (93.0% saved)
+All tests passed.

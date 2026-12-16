@@ -1,0 +1,43 @@
+{
+  "started": "2026-12-11T16:16:59",
+  "experiments": [
+    "e1",
+    "e2",
+    "e3",
+    "e4"
+  ],
+  "config": {
+    "games": 100,
+    "e2_games": 10,
+    "workers": 8,
+    "e1_depth": 4,
+    "e2_depths": [
+      2,
+      3,
+      4
+    ],
+    "e3_depths": [
+      2,
+      4,
+      6
+    ],
+    "e4_depth": 4
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "libraries": "Python standard library only",
+  "opening_random_moves": 4,
+  "opening_seeds": "0 .. games/2 - 1, each played with both colours",
+  "evaluation_weights": {
+    "mobility": 5.0,
+    "corners": 30.0,
+    "positional": 2.0,
+    "disc": 10.0
+  },
+  "x_square_penalty": -25,
+  "c_square_penalty": -10,
+  "edge_bonus": 5,
+  "terminal_weight": 10000,
+  "shallow_minimax": "Minimax depth 2, disc-difference evaluation",
+  "move_ordering": "static square table, corners first"
+}
