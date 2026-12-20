@@ -18,7 +18,7 @@ standard library. The report builder also needs `python-docx`, `Pillow` and `mat
 | `tests.py` | Correctness tests: rules, perft counts to depth 8, Minimax = Alpha-Beta, exact endgame search |
 | `experiments.py` | Every experiment: weight tuning, E1–E4, benchmark (time, nodes, memory), failure cases |
 | `results/` | Output of `experiments.py`: CSV tables, a Markdown summary of each part, `summary.md`, `environment.json`, `run_log.txt` |
-| `report/` | The technical report (`.docx` and `.pdf`), `build_report.py` (builds it from `results/`) and `export_pdf.ps1` |
+| `report/` | The technical report (`.docx` and `.pdf`), the presentation slides (`P08_Othello_Presentation.pdf`), `build_report.py` (builds the report from `results/`) and `export_pdf.ps1` |
 
 ## How to run
 
