@@ -749,7 +749,7 @@ def build(res_dir, out_path):
             "Decision quality: win rate (a draw counts as half) and average final disc difference "
             "with its standard deviation. Computational cost: nodes expanded per move (each call "
             "of the search function), time per move, maximum recursion depth, and peak memory "
-            "allocated during one search (measured with Python's tracemalloc). Inside the "
+            "allocated during one search (measured with Python's tracemalloc [5]). Inside the "
             "matchups, games run on parallel processes, so times there depend on load; the "
             "benchmark therefore searches the same positions one at a time for clean costs."])
     hw = (f"{env['cpu']}, {env['logical_cores']} logical cores"
@@ -777,7 +777,7 @@ def build(res_dir, out_path):
           "Table 2 are used in every experiment below.")
 
     R.subheading("Baseline comparison (E1)")
-    R.table(f"Baseline comparison, {cfg['games']} games per matchup (A's view; time inside games, parallel load).",
+    R.table(f"Baseline comparison, {cfg['games']} games per matchup (A's view; nodes averaged over all moves).",
             ["Agent A", "Agent B", "W-L-D", "Win rate", "Disc diff (sd)", "A nodes/move",
              "B nodes/move"],
             [[short(r["agent_a"]), short(r["agent_b"]), wld(r), pct(r["win_rate"]),
