@@ -36,6 +36,8 @@ _Run 2026-12-16T12:04:04, Python 3.13.14, 8 worker processes._
 
 _Run 2026-12-16T15:01:42, Python 3.13.14, 8 worker processes._
 
+**Timing note (added after the run):** the computer paused twice while the AlphaBeta-d6 vs AlphaBeta-d4 games ran (about 5,800 s and about 1,340 s), and the timer kept counting during the pauses. 18 of those 100 games include a pause (seeds 11, 21-26 and 29-33), so the time/move (25.55 s) and max move time (5,904 s) in that row are wrong. For example, seeds 26 (white) and 33 (white) searched exactly the same 938,197 nodes, but took 1,814 s and 220 s. Without the 18 games, AlphaBeta-d6 averaged 4.70 s per move (max 91 s, 8 processes in parallel). Results, disc counts and node counts are not affected. Use `benchmark.md` for clean timings.
+
 
 ## E4: Evaluation features
 

@@ -17,7 +17,7 @@ failure analysis from the proposal. Pure Python 3 (tested on 3.13), standard lib
 | `experiments.py` | Runs E1–E4 and writes CSV and Markdown results |
 | `tune.py` | Experimental tuning of the evaluation weights |
 | `failures.py` | Finds and documents failure cases (horizon effect, endgame misjudgement) |
-| `benchmark.py` | Clean cost per move: every agent searches the same 90 positions, one at a time |
+| `benchmark.py` | Clean cost per move: every agent searches the same 92 positions, one at a time |
 | `gui.py` | Graphical game (tkinter): click to play against any agent, or watch two agents |
 | `play.py` | Console interface: human vs AI, or AI vs AI demo |
 | `test_rules.py` | Rule tests: published perft counts to depth 8, flips, edges, passes, game end |
@@ -88,6 +88,8 @@ beats any heuristic value.
 - Depths, weights, Python version and platform are saved in `results/eN_metadata.json`.
 - Times per move in E1–E4 are measured while games run in parallel (8 processes), so
   compare them within one experiment; `benchmark.py` gives load-free times.
+- In E3, AlphaBeta-d6 vs AlphaBeta-d4, the computer paused twice during the run, so 18 games
+  have wrong move times (up to 5,904 s). Results and node counts are fine; see the note in `results/e3.md`.
 
 ## Results
 
