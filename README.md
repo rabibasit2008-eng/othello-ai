@@ -1,6 +1,6 @@
 # P08: Othello / Reversi AI
 
-CS272 Artificial Intelligence, BSAI-2k25, Fall 2026, SEECS NUST. Group [Group number].
+CS272 Artificial Intelligence, BSAI-2k25, Fall 2026, SEECS NUST. Group 13.
 Muhammad Rabi Basit (572945), Fatima Tuz Zahra (548819).
 
 A complete Othello environment, two baseline agents (Random and a shallow Minimax), and

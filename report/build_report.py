@@ -518,7 +518,7 @@ def build(res_dir, out_path):
     for line in ("CS272: Artificial Intelligence", "BSAI-2k25, Fall 2026", "SEECS, NUST"):
         R.para(line, align="center", size=16, space_after=2)
     R.para("", space_after=8)
-    R.para([("Group: [Group number]", True)], align="center", size=14, space_after=4)
+    R.para([("Group: 13", True)], align="center", size=14, space_after=4)
     p = R.para("Date: 21", align="center", size=14, space_after=30)
     r = p.add_run("st")
     set_font(r, size=14)
@@ -1046,9 +1046,12 @@ def build(res_dir, out_path):
     # ---------------- 7. contributions --------------------------------------
     R.heading("Individual Contributions")
     R.table("Contribution of each member.", ["Member", "Contribution"], [
-        ["Muhammad Rabi Basit (572945)", "[To be written by the group]"],
-        ["Fatima Tuz Zahra (548819)", "[To be written by the group]"],
-        ["Both", "[To be written by the group]"],
+        ["Muhammad Rabi Basit (572945)", "Game environment (othello.py: board, legal moves, flipping, "
+                                          "passes, game end), baseline agents (Random and Shallow "
+                                          "Minimax), experiment runner and logging."],
+        ["Fatima Tuz Zahra (548819)", "Minimax and Alpha-Beta search, evaluation function and move "
+                                      "ordering, weight tuning, analysis of the results."],
+        ["Both", "Testing, technical report, presentation and demo."],
     ], [2.2, 4.4])
     R.para("Both members understand the complete project: the game model, both agents, the "
            "evaluation function, the experiments and the results.")
