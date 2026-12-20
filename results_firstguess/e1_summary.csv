@@ -1,4 +1,0 @@
-agent_a,agent_b,games,wins,losses,draws,win_rate,avg_diff,a_nodes_per_move,a_time_per_move,a_max_depth,a_max_move_time,b_nodes_per_move,b_time_per_move,b_max_depth,b_max_move_time,wall_time_s
-AlphaBeta-d4,Random,100,99,1,0,0.99,46.39,578.9954241464274,0.3027729078140097,4,5.523818299989216,0.0,0.0,0,0.0,113.0
-AlphaBeta-d4,ShallowMinimax-d2,100,98,2,0,0.98,44.86,447.7457627118644,0.27917667503515986,4,5.43640590000723,44.97260273972603,0.006355656678233447,2,0.047160299989627674,106.7
-ShallowMinimax-d2,Random,100,72,28,0,0.72,11.85,71.689453125,0.007894851640645583,2,0.04708770000434015,0.0,0.0,0,0.0,4.3

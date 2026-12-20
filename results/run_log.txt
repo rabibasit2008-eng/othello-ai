@@ -1,0 +1,58 @@
+tune:
+  start weights: mobility=5, corners=30, positional=2, disc=10
+  mobility x0.5: 13-87-0 (13%)
+  mobility x2: 78-22-0 (78%)
+  corners x0.5: 45-49-6 (48%)
+  corners x2: 47-47-6 (50%)
+  positional x0.5: 42-56-2 (43%)
+  positional x2: 49-51-0 (49%)
+  disc x0.5: 71-27-2 (72%)
+  disc x2: 16-83-1 (16%)
+  suggested weights: mobility=10, corners=30, positional=2, disc=5 (agents.py uses mobility=10, corners=30, positional=4, disc=5)
+e1:
+  AlphaBeta-d4 vs Random (100 games)... e1:
+  AlphaBeta-d4 vs Random (100 games)... 100-0-0, avg diff +52.3 [54.9s]
+  AlphaBeta-d4 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +52.3 [39.9s]
+  ShallowMinimax-d2 vs Random (100 games)... 72-28-0, avg diff +11.8 [1.9s]
+e2:
+  depth 2 (10 games)... 275/275 identical, 50.8% nodes saved [1.8s]
+  depth 3 (10 games)... 298/298 identical, 67.6% nodes saved [10.2s]
+  depth 4 (10 games)... 296/296 identical, 88.0% nodes saved [42.2s]
+e3:
+  AlphaBeta-d2 vs ShallowMinimax-d2 (100 games)... 94-6-0, avg diff +41.7 [6.8s]
+  AlphaBeta-d4 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +52.3 [46.0s]
+  AlphaBeta-d6 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +55.0 [457.4s]
+  AlphaBeta-d4 vs AlphaBeta-d2 (100 games)... 94-6-0, avg diff +34.8 [67.7s]
+  AlphaBeta-d6 vs AlphaBeta-d4 (100 games)... 76-22-2, avg diff +16.5 [1159.8s]
+e4:
+  AlphaBeta-d4 vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +52.3 [39.0s]
+  AlphaBeta-d4-no-mobility vs ShallowMinimax-d2 (100 games)... 98-2-0, avg diff +47.9 [15.5s]
+  AlphaBeta-d4-no-corners vs ShallowMinimax-d2 (100 games)... 97-2-1, avg diff +41.2 [38.0s]
+  AlphaBeta-d4-no-positional vs ShallowMinimax-d2 (100 games)... 100-0-0, avg diff +51.2 [34.0s]
+  AlphaBeta-d4-no-disc vs ShallowMinimax-d2 (100 games)... 98-2-0, avg diff +50.6 [31.4s]
+  AlphaBeta-d4-no-mobility vs AlphaBeta-d4 (100 games)... 23-72-5, avg diff -21.1 [45.4s]
+  AlphaBeta-d4-no-corners vs AlphaBeta-d4 (100 games)... 23-74-3, avg diff -17.4 [124.7s]
+  AlphaBeta-d4-no-positional vs AlphaBeta-d4 (100 games)... 35-65-0, avg diff -8.8 [128.0s]
+  AlphaBeta-d4-no-disc vs AlphaBeta-d4 (100 games)... 58-40-2, avg diff +5.4 [125.8s]
+benchmark:
+  92 positions
+  Shallow Minimax d2 (baseline): 47 nodes, 0.0007s, 2.0 KB
+  Minimax d2: 47 nodes, 0.0037s, 2.5 KB
+  Minimax d3: 445 nodes, 0.0317s, 3.5 KB
+  Minimax d4: 3064 nodes, 0.2045s, 4.6 KB
+  Alpha-Beta d2: 25 nodes, 0.002s, 2.5 KB
+  Alpha-Beta d4: 382 nodes, 0.0216s, 4.4 KB
+  Alpha-Beta d6: 5777 nodes, 0.3376s, 7.9 KB
+  Alpha-Beta d4, no ordering: 439 nodes, 0.1364s, 4.5 KB
+  Final agent: Alpha-Beta d4 + endgame search: 468 nodes, 0.1021s, 4.8 KB
+failures:
+  case 1: horizon effect...
+  case 2: endgame misjudgement...
+Done in 3456s. Results in results/
+benchmark:
+  92 positions
+  Shallow Minimax d2 (baseline): 47 nodes, 0.003s, 2.0 KB
+  Minimax d2: 47 nodes, 0.0142s, 2.5 KB
+  Minimax d3: 445 nodes, 0.1487s, 3.5 KB
+  Minimax d4: 3064 nodes, 0.9905s, 4.6 KB
+  Alpha-Beta d2: 25 nodes, 0.0069s, 2.5 KB

@@ -124,7 +124,7 @@ for _i in range(2, 6):
     EDGE_SQUARES.update({(0, _i), (7, _i), (_i, 0), (_i, 7)})
 
 # Weights first set by hand (before tuning). Kept for the record and as
-# the starting point of tune.py.
+# the starting point of the tuning (python experiments.py tune).
 FIRST_GUESS_WEIGHTS = {
     "mobility": 5.0,
     "corners": 30.0,
@@ -132,12 +132,12 @@ FIRST_GUESS_WEIGHTS = {
     "disc": 10.0,
 }
 
-# Weights after tune.py (mobility x2, positional x2, disc x0.5): the tuned
-# set beat the first guess 70-27-3 over 100 games at depth 4.
+# Weights after tuning (python experiments.py tune): mobility x2 and
+# disc x0.5 each reached 55% against the first guess; see results/tune.md.
 DEFAULT_WEIGHTS = {
     "mobility": 10.0,    # x feature in [-100, 100]
     "corners": 30.0,     # x feature in [-100, 100]
-    "positional": 4.0,   # x feature, roughly [-150, 120]
+    "positional": 2.0,   # x feature, roughly [-150, 120]
     "disc": 5.0,         # x feature in [-100, 100], scaled by game phase
 }
 

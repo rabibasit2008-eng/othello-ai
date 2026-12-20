@@ -1,0 +1,81 @@
+{
+  "python": "3.13.14",
+  "implementation": "CPython",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz",
+  "logical_cores": 8,
+  "ram_gb": 15.7,
+  "libraries": "Python standard library only",
+  "config": {
+    "games": 100,
+    "workers": 8,
+    "quick": false,
+    "main_depth": 4,
+    "tune_depth": 4,
+    "e2_games": 10,
+    "e2_depths": [
+      2,
+      3,
+      4
+    ],
+    "e3_depths": [
+      2,
+      4,
+      6
+    ],
+    "bench_openings": 3,
+    "horizon_openings": 10,
+    "endgame_openings": 30
+  },
+  "opening_random_moves": 4,
+  "experiment_seeds": "0..49, each with both colours",
+  "tuning_seeds": "1000..1049",
+  "random_agent_seeds": "10000 + 2*seed (+1 when A is White); 20000 + ... for B",
+  "evaluation_weights": {
+    "mobility": 10.0,
+    "corners": 30.0,
+    "positional": 2.0,
+    "disc": 5.0
+  },
+  "first_guess_weights": {
+    "mobility": 5.0,
+    "corners": 30.0,
+    "positional": 2.0,
+    "disc": 10.0
+  },
+  "x_square_penalty": -25,
+  "c_square_penalty": -10,
+  "edge_bonus": 5,
+  "terminal_weight": 10000,
+  "endgame_empties": 10,
+  "runs": {
+    "tune": {
+      "finished": "2026-12-20T17:10:37",
+      "wall_time_s": 1148.0
+    },
+    "e1": {
+      "finished": "2026-12-20T17:13:05",
+      "wall_time_s": 96.7
+    },
+    "e2": {
+      "finished": "2026-12-20T17:14:00",
+      "wall_time_s": 54.2
+    },
+    "e3": {
+      "finished": "2026-12-20T17:42:57",
+      "wall_time_s": 1737.6
+    },
+    "e4": {
+      "finished": "2026-12-20T17:52:39",
+      "wall_time_s": 582.0
+    },
+    "benchmark": {
+      "finished": "2026-12-20T18:03:28",
+      "wall_time_s": 648.7
+    },
+    "failures": {
+      "finished": "2026-12-20T18:09:04",
+      "wall_time_s": 336.1
+    }
+  }
+}

@@ -1,0 +1,10 @@
+step,feature,factor,weights,wins,losses,draws,win_rate,avg_diff
+single,mobility,0.5,"mobility=2.5, corners=30, positional=2, disc=10",13,87,0,0.13,-25.22
+single,mobility,2.0,"mobility=10, corners=30, positional=2, disc=10",78,22,0,0.78,19.55
+single,corners,0.5,"mobility=5, corners=15, positional=2, disc=10",45,49,6,0.48,-0.37
+single,corners,2.0,"mobility=5, corners=60, positional=2, disc=10",47,47,6,0.5,-0.13
+single,positional,0.5,"mobility=5, corners=30, positional=1, disc=10",42,56,2,0.43,-8.95
+single,positional,2.0,"mobility=5, corners=30, positional=4, disc=10",49,51,0,0.49,2.38
+single,disc,0.5,"mobility=5, corners=30, positional=2, disc=5",71,27,2,0.72,13.08
+single,disc,2.0,"mobility=5, corners=30, positional=2, disc=20",16,83,1,0.165,-25.7
+combined,mobility+disc,,"mobility=10, corners=30, positional=2, disc=5",83,17,0,0.83,22.6

@@ -1,8 +1,8 @@
 {
  "horizon": {
-  "positions": 162,
+  "positions": 160,
   "games": 20,
-  "differ": 85,
+  "differ": 82,
   "failures": 7,
   "threshold": 500,
   "opening_seed": 0,
@@ -99,9 +99,9 @@
    5,
    6
   ],
-  "d2_value": 3255.062893081761,
-  "d6_value_of_d2_move": 2038.5588972431078,
-  "d6_value": 3327.8654970760235,
+  "d2_value": 3195.062893081761,
+  "d6_value_of_d2_move": 1968.5588972431078,
+  "d6_value": 3257.8654970760235,
   "line2": [
    [
     2,
@@ -150,27 +150,85 @@
   ]
  },
  "endgame": {
-  "positions": 37,
+  "positions": 35,
   "games": 60,
-  "wrong": 13,
-  "avg_lost_when_wrong": 4.6923076923076925,
+  "wrong": 18,
   "win_to_loss": 0,
-  "total_lost": 61,
-  "total_lost_no_mobility": 52,
-  "wrong_no_mobility": 11,
-  "total_lost_with_endgame_search": 0,
-  "opening_seed": 0,
+  "total_lost": 81,
+  "total_lost_final_agent": 0,
+  "avg_lost_when_wrong": 4.5,
+  "opening_seed": 8,
   "ply": 46,
-  "player": 1,
+  "player": 2,
   "board": [
    [
-    1,
-    1,
-    1,
     0,
     0,
     0,
     2,
+    2,
+    2,
+    2,
+    2
+   ],
+   [
+    2,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+   ],
+   [
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+   ],
+   [
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2
+   ],
+   [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   [
+    2,
+    1,
+    2,
+    1,
+    1,
+    0,
+    1,
+    2
+   ],
+   [
+    2,
+    2,
+    2,
+    2,
+    1,
+    0,
+    0,
     1
    ],
    [
@@ -180,150 +238,74 @@
     2,
     2,
     0,
-    2,
-    1
-   ],
-   [
     0,
-    2,
-    1,
-    2,
-    2,
-    2,
-    2,
-    1
-   ],
-   [
-    0,
-    2,
-    2,
-    2,
-    2,
-    1,
-    2,
-    1
-   ],
-   [
-    0,
-    0,
-    2,
-    2,
-    1,
-    2,
-    2,
-    1
-   ],
-   [
-    0,
-    1,
-    0,
-    2,
-    2,
-    1,
-    2,
-    1
-   ],
-   [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
-   ],
-   [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1
+    0
    ]
   ],
   "agent_move": [
    0,
-   4
+   2
   ],
   "best_move": [
-   4,
-   0
+   7,
+   5
   ],
   "moves": [
    {
     "move": [
+     7,
+     7
+    ],
+    "search_value": 3565.714285714286,
+    "exact": 56
+   },
+   {
+    "move": [
      0,
+     2
+    ],
+    "search_value": 3592.719298245614,
+    "exact": 48
+   },
+   {
+    "move": [
+     7,
      5
     ],
-    "search_value": 4061.5079365079364,
-    "exact": 42
-   },
-   {
-    "move": [
-     2,
-     0
-    ],
-    "search_value": 3692.9885057471265,
-    "exact": 36
-   },
-   {
-    "move": [
-     0,
-     3
-    ],
-    "search_value": 3657.4712643678163,
-    "exact": 26
-   },
-   {
-    "move": [
-     0,
-     4
-    ],
-    "search_value": 4262.068965517241,
-    "exact": 22
-   },
-   {
-    "move": [
-     3,
-     0
-    ],
-    "search_value": 3701.6748768472908,
-    "exact": 30
-   },
-   {
-    "move": [
-     4,
-     0
-    ],
-    "search_value": 4030.8045977011493,
-    "exact": 44
+    "search_value": 3565.714285714286,
+    "exact": 56
    },
    {
     "move": [
      5,
-     2
+     5
     ],
-    "search_value": 3699.5402298850577,
-    "exact": 26
+    "search_value": 3166.32183908046,
+    "exact": 44
+   },
+   {
+    "move": [
+     6,
+     5
+    ],
+    "search_value": 2830.689655172414,
+    "exact": 34
    },
    {
     "move": [
      1,
-     5
+     1
     ],
-    "search_value": 3947.3891625615765,
-    "exact": 28
+    "search_value": 2446.32183908046,
+    "exact": 50
    },
    {
     "move": [
-     4,
-     1
+     6,
+     6
     ],
-    "search_value": 3670.64039408867,
-    "exact": 30
+    "search_value": 3486.2280701754385,
+    "exact": 50
    }
   ]
  }

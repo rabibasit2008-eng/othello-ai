@@ -1,10 +1,10 @@
-agent,positions,mean_nodes,median_nodes,max_nodes,mean_time_s,median_time_s,max_time_s,us_per_node,max_depth
-"Shallow Minimax (d2, disc diff)",92,50,46,163,0.0007,0.0007,0.002,15,2
-Minimax d2,92,50,46,163,0.0038,0.003,0.014,77,2
-Minimax d3,92,488,416,1962,0.0328,0.029,0.157,67,3
-Minimax d4,92,3404,2503,21246,0.2285,0.1672,1.687,67,4
-Alpha-Beta d2,92,26,25,71,0.0021,0.0016,0.009,80,2
-Alpha-Beta d4,92,406,322,2373,0.0238,0.0154,0.165,59,4
-Alpha-Beta d6,92,5880,4079,38701,0.3313,0.1775,2.621,56,6
-"Alpha-Beta d4, no ordering",92,514,348,3421,0.0318,0.0153,0.226,62,4
-Final agent: Alpha-Beta d4 + endgame search,92,823,340,30720,0.0356,0.0211,0.46,43,14
+agent,positions,mean_nodes,median_nodes,max_nodes,mean_time_s,median_time_s,max_time_s,us_per_node,max_depth,mean_peak_kb,max_peak_kb
+Shallow Minimax d2 (baseline),92,47,46,163,0.0007,0.0006,0.002,14,2,2.0,2.6
+Minimax d2,92,47,46,163,0.0037,0.0033,0.014,78,2,2.5,3.2
+Minimax d3,92,445,372,1962,0.0317,0.0291,0.154,71,3,3.5,4.6
+Minimax d4,92,3064,2206,21246,0.2045,0.1389,1.666,67,4,4.6,6.7
+Alpha-Beta d2,92,25,25,71,0.002,0.0017,0.009,77,2,2.5,3.1
+Alpha-Beta d4,92,382,300,2291,0.0216,0.013,0.16,56,4,4.4,6.4
+Alpha-Beta d6,92,5777,3267,41869,0.3376,0.1292,2.776,58,6,7.9,11.4
+"Alpha-Beta d4, no ordering",92,439,322,2361,0.1364,0.0729,1.007,311,4,4.5,6.5
+Final agent: Alpha-Beta d4 + endgame search,92,468,324,2789,0.1021,0.0656,0.725,218,15,4.8,10.8
