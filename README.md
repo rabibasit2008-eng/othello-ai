@@ -6,7 +6,7 @@ Muhammad Rabi Basit (572945), Fatima Tuz Zahra (548819).
 A complete Othello environment, two baseline agents (Random and a shallow Minimax), and
 an improved agent: Alpha-Beta search with move ordering, a tuned heuristic evaluation and
 an exact endgame search. The project uses Python 3 (tested on 3.13) and needs only the
-standard library. The report builder also needs `python-docx`, `Pillow` and `matplotlib`.
+standard library.
 
 ## Files
 
@@ -18,7 +18,6 @@ standard library. The report builder also needs `python-docx`, `Pillow` and `mat
 | `tests.py` | Correctness tests: rules, perft counts to depth 8, Minimax = Alpha-Beta, exact endgame search |
 | `experiments.py` | Every experiment: weight tuning, E1–E4, benchmark (time, nodes, memory), failure cases |
 | `results/` | Output of `experiments.py`: CSV tables, a Markdown summary of each part, `summary.md`, `environment.json`, `run_log.txt` |
-| `report/` | The technical report (`.docx` and `.pdf`), the presentation slides (`P08_Othello_Presentation.pdf`), `build_report.py` (builds the report from `results/`) and `export_pdf.ps1` |
 
 ## How to run
 
@@ -29,10 +28,6 @@ python tests.py                        # all tests, about 2-3 minutes
 python experiments.py all              # all experiments into results/ (1-2 hours on 8 cores)
 python experiments.py e1 e3            # only some parts (tune e1 e2 e3 e4 benchmark failures)
 python experiments.py all --quick      # 2-minute check that everything runs
-
-pip install python-docx pillow matplotlib
-python report/build_report.py          # rebuild the report from results/
-powershell -ExecutionPolicy Bypass -File report/export_pdf.ps1   # export to PDF (needs Word)
 ```
 
 ## Agents
@@ -70,8 +65,7 @@ outranks any heuristic score.
 
 ## Results
 
-The full tables are in `results/summary.md`, and the report in `report/` explains them. The
-final agent is Alpha-Beta at depth 4 with the tuned weights and the exact endgame search.
+The full tables are in `results/summary.md`. The final agent is Alpha-Beta at depth 4 with the tuned weights and the exact endgame search.
 
 - **Tuning:** mobility ×2 and disc ×0.5 each reached 55% against the starting weights.
   Together they won 83–17.
@@ -93,4 +87,4 @@ final agent is Alpha-Beta at depth 4 with the tuned weights and the exact endgam
 - **Timing note:** two benchmark timings (Alpha-Beta without ordering, and the final agent)
   were measured while other programs were running, so they are too high. Their node counts and
   memory are correct. For clean times, rerun `python experiments.py benchmark` on an idle
-  machine, then rebuild the report.
+  machine.
